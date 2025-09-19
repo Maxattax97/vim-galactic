@@ -1,6 +1,65 @@
-*galactic.txt*	For Vim version 7.4	Last change: 2019 March 26
+*galactic.txt*	For Neovim 		Last change: 2025 Sep 18
+
+
+			Galactic color scheme
+
+Modernized and actively maintained Solarized color scheme for Vim.
+
 ==============================================================================
-Galactic license		*galactic-license*
+Colorscheme options				*galactic-options*
+
+						*g:solarized_diffmode*
+Tweak the way diffs are displayed. Allowed values are `"normal"` (default),
+`"high"`, and `"low"`.
+>
+	let g:solarized_diffmode = "normal"
+<
+						*g:solarized_extra_hi_groups*
+Set to 0 to disable filetype-specific syntax highlight group.
+>
+	let g:solarized_extra_hi_groups = 1
+<
+NOTE: setting this to 0 may avoid "a wake of destruction when switching away"
+(T. Pope) in older versions of Vim—that is, when you switch to a different
+colorscheme the highlighting may look wrong or disabled.
+
+						*g:solarized_italics*
+Set to 0 if you do not want to enable italics.
+>
+	let g:solarized_italics = 1
+<
+
+						*g:solarized_old_cursor_style*
+Set to 1 if you want to use the original Solarized's cursor style. By default,
+the cursor is blue. NOTE: your terminal may override the cursor's color.
+>
+	let g:solarized_old_cursor_style = 0
+<
+						*g:solarized_statusline*
+Set to `"low"` to reduce the contrast in the status line. Set to `"flat"` to
+make the status lines, tab bars and vertical splits similar to how they look
+in the flat variant (of course, `"flat"` does not have any effect in the flat
+variant).
+>
+	let g:solarized_statusline = "normal"
+<
+						*g:solarized_termtrans*
+Set to 1 if you want a transparent background. Takes effect only in the
+terminal.
+>
+	let g:solarized_termtrans = 0
+<
+						*g:solarized_t_Co*
+Set this to tell the colorscheme how many colors are available.
+
+						*g:solarized_visibility*
+Tweak the visibility of a few  elements. Allowed values are `"normal"`
+(default), `"high"`, and `"low"`.
+>
+	let g:solarized_visibility = "normal"
+<
+==============================================================================
+Galactic license				*galactic-license*
 
 Copyright (c) 2019 Max O'Cull
 
@@ -22,61 +81,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ==============================================================================
-Galactic colorscheme			*galactic*
 
-						*g:galactic_diffmode*
-Tweak the way diffs are displayed. Allowed values are `"normal"` (default),
-`"high"`, and `"low"`.
->
-	let g:galactic_diffmode = "normal"
-<
-					*g:galactic_enable_extra_hi_groups*
-Set to 1 to enable filetype-specific syntax highlight group.
->
-	let g:galactic_enable_extra_hi_groups = 0
-<
-NOTE: setting this to 1 may leave "a wake of destruction when switching away"
-(T. Pope), that is, when you switch to a different colorscheme the
-highlighting may look wrong or disabled.
-						*g:galactic_old_cursor_style*
-Set to 1 if you want to use the original Galactic's cursor style. By default,
-the cursor is blue. NOTE: your terminal may override the cursor's color.
->
-	let g:galactic_old_cursor_style = 0
-<
-						*g:galactic_statusline*
-Set to `"low"` to reduce the contrast in the status line. Set to `"flat"` to
-make the status lines, tab bars and vertical splits similar to how they look
-in the flat variant (of course, `"flat"` does not have any effect in the flat
-variant).
->
-	let g:galactic_statusline = "normal"
-<
-						*g:galactic_term_italics*
-Set to 1 if you want to enable italics in the terminal.
->
-	let g:galactic_term_italics = 0
-<
-						*g:galactic_termtrans*
-Set to 1 if you want a transparent background. Takes effect only in the
-terminal.
->
-	let g:galactic_termtrans = 0
-<
-						*g:galactic_visibility*
-Tweak the visibility of a few  elements. Allowed values are `"normal"`
-(default), `"high"`, and `"low"`.
->
-	let g:galactic_visibility = "normal"
-<
+ vim:tw=78:ts=8:noet:ft=help:norl:
 
-
-==============================================================================
-Galactic other options			*galactic-other-options*
-
-							*g:galactic_use16*
-Set to 1 if you want to force the use of 16 colors.
->
-	let g:galactic_use16 = 0
-<
-vim:tw=78:ts=8:ft=help:norl:
