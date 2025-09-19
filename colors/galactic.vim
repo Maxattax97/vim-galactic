@@ -69,18 +69,6 @@ hi! link @constant Constant
 hi! link @string String
 hi! link @comment Comment
 
-if get(g:, 'solarized_termtrans', 1)
-  let g:solarized_termtrans=1
-endif
-if get(g:, 'solarized_extra_hi_groups', 1)
-  let g:solarized_extra_hi_groups=1
-endif
-if get(g:, 'solarized_plugin_hi_groups', 1)
-  let g:solarized_plugin_hi_groups=1
-endif
-if get(g:, 'solarized_term_italics', 1)
-  let g:solarized_term_italics=1
-endif
 if &background ==# 'dark'
   let g:terminal_color_0 = '#303030'
   let g:terminal_color_1 = '#ff511a'
@@ -909,18 +897,6 @@ else
 endif
 
 if s:t_Co >= 256
-  if get(g:, 'solarized_termtrans', 1)
-    let g:solarized_termtrans=1
-  endif
-  if get(g:, 'solarized_extra_hi_groups', 1)
-    let g:solarized_extra_hi_groups=1
-  endif
-  if get(g:, 'solarized_plugin_hi_groups', 1)
-    let g:solarized_plugin_hi_groups=1
-  endif
-  if get(g:, 'solarized_term_italics', 1)
-    let g:solarized_term_italics=1
-  endif
   if &background ==# 'dark'
     if s:termtrans
       hi Normal ctermfg=247 ctermbg=NONE cterm=NONE
@@ -1715,18 +1691,6 @@ if s:t_Co >= 256
 endif
 
 if s:t_Co >= 16
-  if get(g:, 'solarized_termtrans', 1)
-    let g:solarized_termtrans=1
-  endif
-  if get(g:, 'solarized_extra_hi_groups', 1)
-    let g:solarized_extra_hi_groups=1
-  endif
-  if get(g:, 'solarized_plugin_hi_groups', 1)
-    let g:solarized_plugin_hi_groups=1
-  endif
-  if get(g:, 'solarized_term_italics', 1)
-    let g:solarized_term_italics=1
-  endif
   if &background ==# 'dark'
     if s:termtrans
       hi Normal ctermfg=14 ctermbg=NONE cterm=NONE

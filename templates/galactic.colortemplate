@@ -21,23 +21,6 @@ Include: _global.colortemplate
 
 Variant: gui 256 16
 
-; Presets {{{
-verbatim
-if get(g:, '@optionprefix_termtrans', 1)
-  let g:@optionprefix_termtrans=1
-endif
-if get(g:, '@optionprefix_extra_hi_groups', 1)
-  let g:@optionprefix_extra_hi_groups=1
-endif
-if get(g:, '@optionprefix_plugin_hi_groups', 1)
-  let g:@optionprefix_plugin_hi_groups=1
-endif
-if get(g:, '@optionprefix_term_italics', 1)
-  let g:@optionprefix_term_italics=1
-endif
-endverbatim
-; }}}
-
 Background: dark
 ; Dark color palette {{{
 ; Color name    GUI     Base256 Base16
