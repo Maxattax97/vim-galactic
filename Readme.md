@@ -1,4 +1,5 @@
 # Galactic
+
 _A standard colorscheme to rule the entirety of the Galactic Empire!_
 
 ![A demonstration of Galactic in Suckless's st](.github/demo.png)
@@ -14,14 +15,13 @@ which provides true-colors, though it will attempt to find close colors for
 non-24-bit terminals. I recommend checking out [Suckless's st](https://st.suckless.org/).
 So you'll need:
 
-- Vim ≥7.4.1799, or NeoVim, with `termguicolors` set, **and**
+- NeoVim with `termguicolors` set, **and**
 - [a true-color enabled terminal](https://gist.github.com/XVilka/8346728).
-
-Galactic also works in MacVim, gVim, etc…: no configuration is needed.
 
 ## Options
 
-The following options are inherited from Solarized:
+The following options are inherited from Solarized, although their effects may
+be slightly different from those in the original Solarized:
 
 - `g:galactic_visibility`: one of `"normal"` (default), `"low"`, `"high"`;
 - `g:galactic_diffmode`: one of `"normal"` (default), `"low"`, `"high"`;
@@ -46,27 +46,29 @@ The following options were not available in the original Solarized:
 
 All these options may be used with any Galactic variant.
 
-
 ## Troubleshooting
 
 **Hey, I do not get the right colors when running Vim inside tmux or in my
 favourite true-color enabled terminal!**
 
-Try putting this in your `.vimrc`:
+It may also be necessary to add the following to your `tmux.conf`:
 
-```viml
-let &t_8f = "\<Esc>[38;2;%lu;%lu;%lum"
-let &t_8b = "\<Esc>[48;2;%lu;%lu;%lum"
+```
+# Add truecolor support
+set-option -ga terminal-overrides ",xterm-256color:Tc"
+# Default terminal is 256 colors
+set -g default-terminal "tmux-256color"
 ```
 
-See `:h xterm-true-color` for the details.
+See also these threads:
 
+- [Colors are off when running Vim via SSH inside tmux](https://github.com/lifepillar/vim-solarized8/issues/4#issuecomment-985416964)
+- [Comments look weird in tmux](https://github.com/lifepillar/vim-solarized8/issues/109)
 
 ## Hacking
 
 Do you want to hack the theme? Install
-[Colortemplate](https://github.com/lifepillar/vim-colortemplate), edit the
-`*.colortemplate` files, then rebuild the colorschemes by sourcing
-`scripts/make_colorschemes.vim`.
+[Colortemplate v2](https://github.com/lifepillar/vim-colortemplate), edit the
+`templates/*.colortemplate` files, then rebuild the color schemes.
 
 If you extend or improve Galactic, please consider submitting a pull request!
