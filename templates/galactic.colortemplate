@@ -11,7 +11,6 @@ Author:          Max O'Cull <max.ocull@protonmail.com>
 Maintainer:      Max O'Cull <max.ocull@protonmail.com>
 Website:         https://github.com/maxattax97/vim-galactic
 Description:     Standard colors for the galactic empire.
-Terminal Colors: 256, 16
 Option Prefix:   galactic
 License:         OSI approved MIT license
 ; }}}
@@ -128,7 +127,7 @@ hi CursorLineNr ctermbg=@base03 guibg=@base03 guifg=NONE
 else
 endverbatim
 
-  # Opaque background
+  ; Opaque background
   Normal            base1             back
   FoldColumn        base0             base02
   Folded            base0             base02            bold s=base03
@@ -243,6 +242,11 @@ ReplaceMode          orange            base3             reverse
 VisualMode           magenta           base3             reverse
 CommandMode          magenta           base3             reverse
 ; }}}
+
+; Plugin highlights {{{
+Include: _plugins.colortemplate
+; }}}
+
 ; Neovim (dark) {{{
 Include: _neovim.colortemplate
 ; }}}
@@ -252,10 +256,6 @@ Include: _extra.colortemplate
 Variant: 256 16
 Include: _cleanup.colortemplate
 Variant: gui 256 16
-
-; Plugin highlights {{{
-Include: _plugins.colortemplate
-; }}}
 
 Background: light
 ; Light color palette {{{
@@ -476,6 +476,11 @@ ReplaceMode          orange            base03            reverse
 VisualMode           magenta           base03            reverse
 CommandMode          magenta           base03            reverse
 ; }}}
+
+; Plugin highlights {{{
+Include: _plugins.colortemplate
+; }}}
+
 ; Neovim (light) {{{
 Include: _neovim.colortemplate
 ; }}}
@@ -491,7 +496,3 @@ Background: any
 Include: _bw.colortemplate
 ; }}}
 Include: _cleanup.colortemplate
-
-; Plugin highlights {{{
-Include: _plugins.colortemplate
-; }}}
